@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Overink
+GenericName=Gioco
+Comment=Battaglie di inchiostro tra eroi medusa
+Exec="/home/Jowbin/Desktop/Overink/PC/avvia.sh"
+Icon=/home/Jowbin/Desktop/Overink/PC/overink.png
+Terminal=false
+Categories=Game;ActionGame;
